@@ -7,7 +7,7 @@ testcontainers = "1.21.4"
 vertx = "5.2.3"
 jgit = "7.8.1.202611041320-r"
 
-plugin-jib = "3.5.4"
+plugin-jib = "3.5.5"
 plugin-shadow = "9.6.1"
 
 [libraries]
